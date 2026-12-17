@@ -23,7 +23,7 @@ const moneda = (n) => "$" + Math.round(n).toLocaleString("es-CO");
 const mayor = a.ventaMayor(ventas);
 const dia = a.ventasDelDia(ventas, "2026-09-07");
 
-console.log("=== CAF├ë ORIGEN ┬À REPORTE v0.1 ===");
+console.log("=== CAFE ORIGEN - REPORTE v0.1 ===");
 
 console.log("\nResumen general");
 console.log("  Total vendido:     ", moneda(a.totalVendido(ventas)));
@@ -51,5 +51,5 @@ a.topProductosPorValor(ventas, 3).forEach(([producto, total], i) => {
 });
 
 console.log(
-  `\nD├¡a 2026-09-07: ${dia.length} ventas ┬À total ${moneda(a.totalVendido(dia))} ┬À ticket ${moneda(a.ticketPromedio(dia))}`
+  `\n Día 2026-09-07: ${dia.length} ventas total ${moneda(a.totalVendido(dia))}  ticket ${moneda(a.ticketPromedio(dia))}`
 );
